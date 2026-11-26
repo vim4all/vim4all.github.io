@@ -3,8 +3,17 @@
 - type: github
   icon: "fab fa-github"
 
-- type: twitter
-  icon: "fa-brands fa-x-twitter"
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/bohdan-pakhaliuk/"
+
+- type: google-scholar
+  icon: "fas fa-graduation-cap"
+  url: "https://scholar.google.com/citations?user=tItUmp0AAAAJ"
+
+- type: orcid
+  icon: "fab fa-orcid"
+  url: "https://orcid.org/0000-0002-2303-5084"
 
 - type: email
   icon: "fas fa-envelope"

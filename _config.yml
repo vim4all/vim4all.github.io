@@ -16,20 +16,22 @@ timezone:
 
 title: Bohdan Pakhaliuk # the main title
 
-tagline: PhD, Embedded systems programmer # it will display as the subtitle
+tagline: PhD, Embedded Systems Engineer · Wireless Power Transfer # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  A minimal, responsive and feature-rich Jekyll theme for technical writing.
+  Bohdan Pakhaliuk — embedded systems engineer (C/C++, STM32, ESP32, Linux) and
+  PhD researcher in wireless power transfer and EV wireless charging. Notes on
+  embedded development, power electronics, Linux, plus open lecture courses.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: ""
+url: "https://vim4all.github.io"
 
 github:
   username: vim4all # change to your GitHub username
 
 twitter:
-  username: twitter_username # change to your Twitter username
+  username: # no Twitter/X account
 
 social:
   # Change to your full name.
@@ -38,8 +40,13 @@ social:
   email: bohdan.pakhaliuk@gmail.com # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
+    - https://github.com/vim4all
+    - https://www.linkedin.com/in/bohdan-pakhaliuk/
+    - https://scholar.google.com/citations?user=tItUmp0AAAAJ
+    - https://orcid.org/0000-0002-2303-5084
+    - https://www.researchgate.net/profile/Bohdan-Pakhaliuk
+    - https://www.scopus.com/authid/detail.uri?authorId=57204497228
+    - https://ieeexplore.ieee.org/author/37086467198
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username

@@ -2,9 +2,43 @@
 # the default layout is 'page'
 icon: fas fa-info-circle
 order: 4
+description: Bohdan Pakhaliuk — embedded systems engineer and PhD in wireless power transfer. CV, publications, patents, open-source projects and lecture courses.
 ---
 
 # Bohdan Pakhaliuk
+
+Embedded systems engineer (C/C++, STM32, ESP32, FreeRTOS, embedded Linux) and
+PhD researcher in **wireless power transfer (WPT)** and wireless charging for
+electric vehicles. Lecturer at Chernihiv Polytechnic National University.
+Based in Chernihiv, Ukraine and Tallinn, Estonia.
+
+[GitHub](https://github.com/vim4all) ·
+[LinkedIn](https://www.linkedin.com/in/bohdan-pakhaliuk/) ·
+[Google Scholar](https://scholar.google.com/citations?user=tItUmp0AAAAJ) ·
+[ORCID](https://orcid.org/0000-0002-2303-5084) ·
+[ResearchGate](https://www.researchgate.net/profile/Bohdan-Pakhaliuk) ·
+[IEEE Xplore](https://ieeexplore.ieee.org/author/37086467198) ·
+[PhD thesis (PDF)](https://stu.cn.ua/wp-content/uploads/2024/09/dissertation_pakhaliuk_ua.pdf)
+
+---
+
+## Open-Source Projects
+
+- [**VimCommander**](https://github.com/vim4all/VimCommander) — two-pane graphical file manager driven with vim keys (Python, Qt)
+- [**ESP32 C Template**](https://github.com/vim4all/ESP32_C_Template) — ESP-IDF project template with dev container, build, flash and OpenOCD scripts
+- [**WeCharge**](https://github.com/vim4all/WeCharge_startup_presentation) — sensorless dynamic wireless charging for electric vehicles (startup pitch)
+- [**Obsidian Daily Widget**](https://github.com/vim4all/Obsidian_iphone_widget) — Obsidian day-planner widgets for [iPhone](https://github.com/vim4all/Obsidian_iphone_widget), [Windows](https://github.com/vim4all/Obsidian_windows_widget) and [the browser](https://github.com/vim4all/Obsidian_browser_widget)
+- [**EstLrn**](https://github.com/vim4all/Estonian_learning_tool) — Estonian learning tool for English and Ukrainian speakers
+- [**Neovim config**](https://github.com/vim4all/Neovim_lua_config) and [**dotfiles**](https://github.com/vim4all/dotfiles) — Lua Neovim setup for C/C++ embedded work; i3 + tmux Linux workstation
+
+## Open Lecture Courses (Ukrainian, Jupyter)
+
+Interactive lecture notes with simulations, runnable in Binder or Google Colab:
+
+- [Основи радіоелектроніки — Basics of Radio Electronics](https://github.com/vim4all/Lectures_Basics_of_radio_electronics_in_Ukrainian)
+- [Електронні прилади та мікроелектроніка — Electronic Devices](https://github.com/vim4all/Lectures_Electronic_devices)
+- [Схемотехніка радіотехнічних пристроїв — Radio Circuit Design](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian)
+- [MicroPython на ESP32 — MicroPython for ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32)
 
 ---
 
