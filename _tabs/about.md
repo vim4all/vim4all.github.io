@@ -7,7 +7,8 @@ description: Bohdan Pakhaliuk — embedded systems engineer and PhD in wireless 
 
 Embedded systems engineer (C/C++, STM32, ESP32, FreeRTOS, embedded Linux) and
 PhD researcher in **wireless power transfer (WPT)** and wireless charging for
-electric vehicles. Lecturer at Chernihiv Polytechnic National University.
+electric vehicles. Co-founder and senior engineer at DCR Technologies in Tallinn,
+and lecturer at Chernihiv Polytechnic National University.
 Based in Chernihiv, Ukraine and Tallinn, Estonia.
 
 [GitHub](https://github.com/vim4all) ·
@@ -44,6 +45,9 @@ Interactive lecture notes with simulations, runnable in Binder or Google Colab:
 
 ## Work Experience
 
+- **Co-founder / Senior Engineer** — DCR Technologies OÜ<br>
+  *09/03/2026 – present* · Tallinn, Estonia
+
 - **Engineering Disciplines Lecturer** — Chernihiv Polytechnic National University
   (formerly Chernihiv National University of Technology)<br>
   *01/03/2023 – present* · Chernihiv, Ukraine
@@ -70,11 +74,17 @@ Interactive lecture notes with simulations, runnable in Binder or Google Colab:
 
 ## Education
 
+- **Postdoctoral Researcher, Power Electronics Group** — TalTech – Tallinn University of Technology<br>
+  *01/12/2024 – 31/03/2025* · Tallinn, Estonia
+
 - **Ph.D. in Semiconductor Converters for Wireless Charging** — Chernihiv Polytechnic National University<br>
   *31/08/2018 – 23/10/2024* · [thesis (PDF, Ukrainian)](https://stu.cn.ua/wp-content/uploads/2024/09/dissertation_pakhaliuk_ua.pdf)
 
 - **Ph.D. Student in Wireless Power Transfer** — Gdańsk University of Technology<br>
-  *30/09/2018 – present*
+  *30/09/2018 – 23/10/2024*
+
+- **Visiting PhD Student, Power Electronics Group** — TalTech – Tallinn University of Technology<br>
+  *30/09/2020 – 30/12/2020* · Tallinn, Estonia
 
 - **Master's in Electronics** — Chernihiv National University of Technology<br>
   *31/08/2016 – 30/05/2018*
@@ -137,6 +147,7 @@ Interactive lecture notes with simulations, runnable in Binder or Google Colab:
 
 ## Conferences and Seminars
 
+- **Chernihiv, Ukraine** (10–12 Nov 2025) — *Simulation Analysis of Wireless Power Transfer Solutions with Hybrid Inductive and Capacitive Coupling*, XX International Conference MODS 2025: Mathematical and Simulation Modelling of Systems
 - **Chernihiv, Ukraine** (22–23 May 2025) — *Analysis of Ferromagnetic Shielding Patterns in WPT Applications Using PyAEDT (ANSYS)*, Комплексне забезпечення якості технологічних процесів та систем
 - **Riga, Latvia** (9–11 Oct 2023) — *[Analysis and Static Mode Optimization of Simultaneous Inductive and Capacitive WPT System](https://doi.org/10.1109/RTUCON60080.2023.10413112)*, RTUCON 2023
 - **Bordeaux, France** (5–8 Jul 2022) — *[Automatic Position Detection and Transmitter Activation in Dynamic WPT with Air Capacitor](https://doi.org/10.1109/WPW54272.2022.9853972)*, Wireless Power Week 2022
@@ -182,7 +193,7 @@ Interactive lecture notes with simulations, runnable in Binder or Google Colab:
 
 ## Projects
 
-- **«Методи і моделі динамічної бездротової передачі енергії на основі гібридного зв'язку»** — *Methods and models of dynamic wireless power transfer based on hybrid coupling* · 2026–present
+- **«Методи і моделі динамічної бездротової передачі енергії на основі гібридного зв'язку»** — *Methods and models of dynamic wireless power transfer based on hybrid coupling*, №0126U001717 · 2026–present
 - **«Методи й моделі забезпечення цілісності даних у каналах керування БпЛА в умовах застосування засобів РЕБ»** — *Methods and models for data integrity in UAV control channels under electronic warfare*, №0125U001728 · 2025–present
 - **«Забезпечення максимальної ефективності автономних електроенергетичних систем на основі фотоелектричних перетворювачів для спеціальних застосувань»** — *Maximum efficiency of autonomous photovoltaic power systems for special applications*, №0123U100975 · 2024–2025
 - **«Universal Contactless Charging (UCC) parking network for light electric vehicles»**, GFAEEOH24 · 2024–2025
