@@ -1,43 +1,60 @@
-# Chirpy Starter
+# vim4all.github.io
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+Source of [vim4all.github.io](https://vim4all.github.io), the personal site and blog of
+Bohdan Pakhaliuk: embedded systems, wireless power transfer, electronics and Linux notes.
 
-When installing the [**Chirpy**][chirpy] theme through [RubyGems.org][gem], Jekyll can only read files in the folders
-`_data`, `_layouts`, `_includes`, `_sass` and `assets`, as well as a small part of options of the `_config.yml` file
-from the theme's gem. If you have ever installed this theme gem, you can use the command
-`bundle info --path jekyll-theme-chirpy` to locate these files.
+Built with [Jekyll](https://jekyllrb.com) and the [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) theme.
+Every push to `main` is built, link-checked and deployed by
+[`.github/workflows/pages-deploy.yml`](.github/workflows/pages-deploy.yml).
 
-The Jekyll team claims that this is to leave the ball in the user’s court, but this also results in users not being
-able to enjoy the out-of-the-box experience when using feature-rich themes.
+## Layout
 
-To fully use all the features of **Chirpy**, you need to copy the other critical files from the theme's gem to your
-Jekyll site. The following is a list of targets:
+| Path | What it holds |
+| --- | --- |
+| `_posts/` | Blog posts, named `YYYY-MM-DD-slug.md`. The URL is `/posts/slug/`. |
+| `_tabs/about.md` | About page: CV, publications, patents, projects |
+| `assets/img/`, `assets/images/` | Post images |
+| `_config.yml` | Site title, description, social links, theme options |
+| `_data/contact.yml` | Icons in the sidebar |
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
+## Writing a post
+
+Create `_posts/YYYY-MM-DD-slug.md`:
+
+```yaml
+---
+title: Post title
+date: 2026-12-12 12:00:00 +0200
+categories: [electronics]        # or programming, linux
+tags: [python, pyspice]
+description: One sentence for search engines and link previews.
+math: true                        # only if the post has $$ formulas $$
+---
 ```
 
-To save you time, and also in case you lose some files while copying, we extract those files/configurations of the
-latest version of the **Chirpy** theme and the [CD][CD] workflow to here, so that you can start writing in minutes.
+## Run locally
 
-## Usage
+With Ruby 3.1 or newer:
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+```bash
+bundle install
+bundle exec jekyll serve      # http://127.0.0.1:4000
+```
 
-## Contributing
+Or without installing Ruby, in Docker:
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+```bash
+docker run --rm -it -p 4000:4000 -v "$PWD":/srv -w /srv ruby:3.3 \
+  bash -c 'git config --global --add safe.directory /srv && bundle install && bundle exec jekyll serve -H 0.0.0.0'
+```
+
+To run the same checks as CI:
+
+```bash
+JEKYLL_ENV=production bundle exec jekyll build
+bundle exec htmlproofer _site --disable-external
+```
 
 ## License
 
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+Site template from [Chirpy Starter](https://github.com/cotes2020/chirpy-starter), MIT licensed (see `LICENSE`).
