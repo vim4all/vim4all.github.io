@@ -18,6 +18,8 @@ The template targets the **ESP32-S3** with **ESP-IDF v6.0.1**. Flashing, the ser
 
 ## 1. Make it your project
 
+On GitHub, click **Use this template** on the [repository page](https://github.com/vim4all/ESP32_C_Template) to get your own copy with a fresh history, then clone that. Or clone the template directly:
+
 ```bash
 git clone https://github.com/vim4all/ESP32_C_Template.git my_blinky
 cd my_blinky
@@ -39,21 +41,13 @@ sed -i 's#build/ESP32_C_Template.bin#build/my_blinky.bin#' run_flash.sh
 
 The script:
 
-- installs the build prerequisites with `apt`;
+- installs the build prerequisites with `apt`, plus `picocom` for the serial console;
 - clones ESP-IDF v6.0.1 into `~/esp/esp-idf` and installs its tools to `~/.espressif` (the Xtensa toolchain it installs covers the ESP32, ESP32-S2 and ESP32-S3);
 - adds ESP-IDF's `export.sh` to your `~/.bashrc`, so `idf.py` works in every new terminal;
-- adds you to the `dialout` group so you can open serial ports. **Log out and back in once** for that to take effect.
+- adds you to the `dialout` group so you can open serial ports;
+- installs OpenOCD's udev rule, so the debugger can open the chip's USB-JTAG without root.
 
-The console script and the debugger need two more things that the install script doesn't set up:
-
-```bash
-sudo apt install picocom      # used by run_terminal.sh
-
-# let OpenOCD open the USB-JTAG without root
-source ~/esp/esp-idf/export.sh
-sudo cp "$OPENOCD_SCRIPTS/../contrib/60-openocd.rules" /etc/udev/rules.d/
-sudo udevadm control --reload-rules && sudo udevadm trigger
-```
+**Log out and back in once** afterwards, so the new group takes effect.
 
 ## 3. Build and flash
 
@@ -116,7 +110,7 @@ From there, `break`, `next`, `step`, `print` and `bt` work as usual.
 - **`ESP_RTOS none`** turns off OpenOCD's list of FreeRTOS tasks. With the list on, GDB's DAP mode (what VS Code and nvim-dap talk to) sees every task appear as a new thread, decides the target is running, and stack traces fail with `notStopped`. You lose the per-task view, but the halted core debugs normally. I debug from Neovim this way; the nvim-dap setup is in my [Neovim config](https://github.com/vim4all/Neovim_lua_config).
 - **Both cores stay under OpenOCD.** Limiting OpenOCD to core 0 (`ESP_ONLYCPU 1`) looks harmless, but at boot the app starts core 1 and waits for it, and it then hangs there forever.
 
-The script points at the OpenOCD that ESP-IDF v6.0.1 installs (`v0.12.0-esp32-20260304`). After you update ESP-IDF, change the `OPENOCD` path at its top.
+The script runs the OpenOCD that comes with your ESP-IDF, so it keeps working after an ESP-IDF update.
 
 ## 6. Add your own code
 
@@ -175,7 +169,7 @@ On Linux the container runs as root, so the `build` folder it creates belongs to
 - **`/dev/ttyACM0 not found`:** the cable is in the **UART** port, or it's a charge-only cable. `ls /dev/ttyACM* /dev/ttyUSB*` shows what the board appeared as.
 - **`the port is busy`:** `run_terminal.sh` is still open on the port. Quit picocom with `Ctrl-A Ctrl-X`, then flash.
 - **`No serial data received`:** put the chip into download mode: hold **BOOT**, press **RST**.
-- **OpenOCD can't find or open the device:** install the udev rule from step 2, then unplug the board and plug it back in.
+- **`esp_usb_jtag: could not find or open device!` from OpenOCD:** the board isn't on its **USB** port, or the udev rule isn't active yet. Unplug the board and plug it back in after running the install script.
 - **Python environment errors after changing ESP-IDF versions:** run `unset IDF_PYTHON_ENV_PATH`, then `source ~/esp/esp-idf/export.sh`. The scripts already do this.
 - **`build/ESP32_C_Template.bin not found`:** you renamed the project but not `BIN` in `run_flash.sh` (step 1).
 
