@@ -1,5 +1,5 @@
 ---
-title: Networking tool to setup wifi connection in a terminal
+title: Connect to Wi-Fi from the Linux terminal with nmtui and nmcli
 date: 2025-02-08 00:00:00 -0500
 categories: [linux]
 tags: [linux, networking, networkmanager]

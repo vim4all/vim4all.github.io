@@ -1,5 +1,5 @@
 ---
-title: CAN configuration on RPI Zero 2W
+title: "MCP2515 CAN bus on a Raspberry Pi Zero 2 W: setup, test and start at boot"
 date: 2025-02-08 00:00:00 -0500
 categories: [linux]
 tags: [linux, raspberry pi, can, embedded]

@@ -1,9 +1,12 @@
 ---
-title: PySpice diode rectifier simulation
+title: PySpice diode bridge rectifier simulation in Jupyter
 date: 2025-02-14 00:00:00 -0500
 categories: [electronics]
 tags: [electronics, python, pyspice, jupyter]
 math: true
+image:
+  path: /assets/img/pyspice/diode-rectifier.png
+  alt: PySpice simulation of a diode bridge rectifier, 315 V input sine and smoothed output with about 28 V ripple
 description: Simulate a full-wave diode bridge rectifier with PySpice in Jupyter, with sliders for the load resistance, smoothing capacitor and input frequency.
 ---
 

@@ -3,6 +3,9 @@ title: "PySpice in Jupyter: op-amp buffer simulation"
 date: 2025-02-08 00:00:00 -0500
 categories: [electronics]
 tags: [electronics, python, pyspice, jupyter]
+image:
+  path: /assets/img/pyspice/opamp-buffer.png
+  alt: PySpice simulation of a uA741 voltage follower at 2 kHz, output tracking the 0.5 V input
 description: Simulate a μA741 op-amp voltage follower with PySpice in a Jupyter notebook, with a slider for the input frequency.
 ---
 
