@@ -1,6 +1,6 @@
 ---
 title: "STM32 project template in C: CubeMX, CMake and OpenOCD, on Linux and Windows"
-date: 2026-12-18 12:00:00 +0200
+date: 2026-12-18 00:30:00 +0200
 categories: [programming]
 tags: [stm32, stm32cubemx, embedded, c, cmake, openocd, devcontainer]
 description: How to use my STM32G431 C template, with STM32CubeMX for the hardware setup, CMake and Ninja for the build, OpenOCD and an ST-Link for flashing and debugging, VS Code F5 debugging, and a dev container that works on Linux and Windows.
