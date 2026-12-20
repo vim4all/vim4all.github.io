@@ -17,6 +17,10 @@ A two-pane desktop file manager you drive with vim keys: Total Commander's layou
 vim's keyboard, and previews for code, linker map files, STM32CubeMX projects,
 oscilloscope CSVs and 3D models. Windows, macOS and Linux.
 
+```bash
+pipx install vimcommander
+```
+
 [GitHub](https://github.com/vim4all/VimCommander) ·
 [Download](https://github.com/vim4all/VimCommander/releases/latest) ·
 [Blog post: what it does](/posts/VimCommander-file-manager-with-vim-keys/) ·
