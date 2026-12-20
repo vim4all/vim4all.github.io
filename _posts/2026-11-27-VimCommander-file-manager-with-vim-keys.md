@@ -63,14 +63,11 @@ It also shows **STM32CubeMX `.ioc`** projects (chip, clocks, pin table, DMA, int
 ## Try it
 
 - **Windows:** download the zip from the [latest release](https://github.com/vim4all/VimCommander/releases/latest), unzip it, and run `VimCommander.exe`. No Python needed.
-- **Linux and macOS:** run it from source with Python 3.10 or newer:
+- **Linux and macOS:** it's [on PyPI](https://pypi.org/project/vimcommander/) since 0.4.1. With Python 3.10 or newer:
 
 ```bash
-git clone https://github.com/vim4all/VimCommander.git
-cd VimCommander
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python main.py
+pipx install vimcommander
+vimcommander
 ```
 
 It's free and MIT-licensed. If something doesn't work the way your vim fingers expect, or a `.map` or `.ioc` file shows up wrong, please [open an issue](https://github.com/vim4all/VimCommander/issues) or say hello in the [discussions](https://github.com/vim4all/VimCommander/discussions).
