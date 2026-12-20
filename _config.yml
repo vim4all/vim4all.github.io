@@ -68,7 +68,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: # fill in your GoatCounter ID
+    id: vim4all # https://vim4all.goatcounter.com (cookie-free, no personal data)
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
