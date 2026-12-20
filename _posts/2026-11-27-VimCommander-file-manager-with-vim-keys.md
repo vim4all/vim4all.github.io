@@ -2,6 +2,7 @@
 title: "VimCommander 0.4: a two-pane file manager with vim keys, made for embedded work"
 date: 2026-11-27 02:00:00 +0200
 categories: [programming]
+pin: true
 tags: [vim, linux, embedded, python, qt, open-source]
 description: VimCommander is a free two-pane file manager for Windows, macOS and Linux that you drive with vim keys. It previews code, linker map files, STM32CubeMX projects, LTspice results, oscilloscope CSVs and STEP models.
 image:
