@@ -26,30 +26,33 @@ pipx install vimcommander
 [Blog post: what it does](/posts/VimCommander-file-manager-with-vim-keys/) ·
 [Catppuccin theme](https://github.com/vim4all/catppuccin-vimcommander)
 
+Cite: [![DOI 10.5281/zenodo.25626022](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25626022-blue)](https://doi.org/10.5281/zenodo.25626022)
+
 ## Embedded project templates
 
 Start a firmware project with a working build, flash, debug and serial console on day one,
 in a dev container that runs the same on Linux and Windows.
 
-| Template | For | Walkthrough |
-|---|---|---|
-| [STM32_C_Template](https://github.com/vim4all/STM32_C_Template) | STM32CubeMX + CMake, STM32G431 (NUCLEO-G431RB), OpenOCD | [STM32 project template in C](/posts/STM32-C-Template/) |
-| [ESP32_C_Template](https://github.com/vim4all/ESP32_C_Template) | ESP-IDF v6, ESP32 / ESP32-S3, OpenOCD | [ESP32-S3 project template in C](/posts/ESP32-C-Template/) |
+| Template | For | Walkthrough | Cite |
+|---|---|---|---|
+| [STM32_C_Template](https://github.com/vim4all/STM32_C_Template) | STM32CubeMX + CMake, STM32G431 (NUCLEO-G431RB), OpenOCD | [STM32 project template in C](/posts/STM32-C-Template/) | [![DOI 10.5281/zenodo.25626041](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25626041-blue)](https://doi.org/10.5281/zenodo.25626041) |
+| [ESP32_C_Template](https://github.com/vim4all/ESP32_C_Template) | ESP-IDF v6, ESP32 / ESP32-S3, OpenOCD | [ESP32-S3 project template in C](/posts/ESP32-C-Template/) | [![DOI 10.5281/zenodo.25626044](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25626044-blue)](https://doi.org/10.5281/zenodo.25626044) |
 
 ## Free lecture courses (Ukrainian)
 
 Interactive Jupyter lectures with circuit simulations. Open them in the browser
 with Google Colab or Binder, nothing to install.
 
-| Course | Topics |
-|---|---|
-| [Основи радіоелектроніки](https://github.com/vim4all/Lectures_Basics_of_radio_electronics_in_Ukrainian) — Basics of Radio Electronics | circuit analysis, Kirchhoff's laws, nodal analysis |
-| [Електронні прилади та мікроелектроніка](https://github.com/vim4all/Lectures_Electronic_devices) — Electronic Devices | diodes, Zener diodes, BJTs, FETs, SPICE |
-| [Схемотехніка радіотехнічних пристроїв](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian) — Radio Circuit Design | amplifiers, multistage amplifiers, feedback |
-| [MicroPython на ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32) — MicroPython for ESP32 | lectures and lab works for ESP32 |
-| [Workshop: Python tools for teaching electronics](https://github.com/vim4all/Jupyter_workshop) | Jupyter, PySpice transistor and op-amp circuits |
+| Course | Topics | Cite |
+|---|---|---|
+| [Основи радіоелектроніки](https://github.com/vim4all/Lectures_Basics_of_radio_electronics_in_Ukrainian) — Basics of Radio Electronics | circuit analysis, Kirchhoff's laws, nodal analysis | [![DOI 10.5281/zenodo.25606391](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25606391-blue)](https://doi.org/10.5281/zenodo.25606391) |
+| [Електронні прилади та мікроелектроніка](https://github.com/vim4all/Lectures_Electronic_devices) — Electronic Devices | diodes, Zener diodes, BJTs, FETs, SPICE | [![DOI 10.5281/zenodo.25606473](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25606473-blue)](https://doi.org/10.5281/zenodo.25606473) |
+| [Схемотехніка радіотехнічних пристроїв](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian) — Radio Circuit Design | amplifiers, multistage amplifiers, feedback | [![DOI 10.5281/zenodo.25606396](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25606396-blue)](https://doi.org/10.5281/zenodo.25606396) |
+| [MicroPython на ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32) — MicroPython for ESP32 | lectures and lab works for ESP32 | [![DOI 10.5281/zenodo.25606568](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25606568-blue)](https://doi.org/10.5281/zenodo.25606568) |
+| [Workshop: Python tools for teaching electronics](https://github.com/vim4all/Jupyter_workshop) | Jupyter, PySpice transistor and op-amp circuits | [![DOI 10.5281/zenodo.25626040](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25626040-blue)](https://doi.org/10.5281/zenodo.25626040) |
 
 Using them in your own course? You're welcome to: they are open. I'd be glad to hear about it.
+Each DOI leads to the latest archived version on Zenodo; the README of each repository has a ready citation and BibTeX.
 
 ## Productivity tools
 
